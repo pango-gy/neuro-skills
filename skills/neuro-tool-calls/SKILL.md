@@ -10,23 +10,15 @@ The costly mistakes here raise no error. The call succeeds, and the number cover
 ## The loop
 
 1. Call `list_workspaces`. Copy the `id` into `workspace_id` on every platform call. Use only the platforms it lists as connected.
-2. Find the tool and read its description. It holds that tool's units, limits and traps. If you cannot find it, search in English: platform, thing, action ("meta ads insights").
-3. Write down the start and end dates. Then make the call, with names copied from the definition.
+2. Find the tool and open its definition: the description and the list of arguments. Do this before your first call to each tool, even if you have just used a similar tool on another platform. Some apps show you only tool names, and you have to load the definition or read it from a file. If you cannot find the tool, search in English: platform, thing, action ("meta ads insights").
+3. Write down the start and end dates. Then make the call, with names copied from that definition.
 4. Check the result with the table below. Only then calculate or answer.
 
 Loading a tool does not run it. Once it is loaded, call it; do not load it again, and do not write the call as code in your answer. If you can see Neuro tools, you have access: never say you cannot reach the data, or ask the user for it, before a real call has failed.
 
 ## Copy names, never guess
 
-- **Arguments.** Every platform names the same idea differently, so a name that worked on one tool can be wrong on the next. An argument the tool does not define is usually ignored without an error, and you get the default period or no filter.
-
-  | Idea | Names you will meet |
-  |---|---|
-  | Start and end | `since` and `until`, `start_date` and `end_date`, `start_time` and `end_time`, or dates inside the query |
-  | Metrics | `fields`, `metrics`, `columns`, or the SELECT part of a query |
-  | Split by | `breakdown`, `dimensions`, or a segment field in the query |
-  | One row per day | `time_increment`, `granularity`, or a day field |
-
+- **Arguments.** Every platform has its own names for the start date, the metrics, the split and daily rows. The name that worked a moment ago on one platform is wrong on the next. An argument the tool does not define is usually ignored without an error: you get the default period or no filter, and the number looks normal. So never carry a name over from another tool.
 - **Values.** Allowed values differ too. A setting that gives daily rows on one platform can be refused on another, or work only for one ID at a time.
 - **Fields and metrics.** Take them from the tool's description. A name you remember may have been renamed or removed since. If the one you need is not there, look it up with that platform's `search_schema`, `describe_resource`, table info or query validation tool.
 - **IDs.** Copy them from a result and send them as text. Never send a placeholder or an ID from an example.
@@ -45,7 +37,7 @@ Loading a tool does not run it. Once it is loaded, call it; do not load it again
 
 | Check | What goes wrong | What to do |
 |---|---|---|
-| Dates | A day is missing, or the default period came back | Count the dates: 30 days means 30 different dates. State the start and end in the answer |
+| Dates | A day is missing, or the default period came back | Count the dates: 30 days means 30 different dates. If the result shows no dates, compare the date arguments you sent with the definition. State the start and end in the answer |
 | All rows | Many tools return one page. The sum of a page looks like a total | If you see a next page, a cursor, "truncated", or exactly as many rows as the limit, fetch the rest with the same arguments. Do not add up a long list yourself: get the total with the same call without the daily split, or run code |
 | Money | Micros read as currency, or the wrong currency | Use `_in_currency` columns as they are. Without them, divide micros by 1,000,000. Google Ads also returns average costs and cost per conversion in micros, though their names do not say so. Take the currency from the account, not from the user's language |
 | Tax | One platform includes tax in cost and another does not | Read the description. Say so when you compare platforms |

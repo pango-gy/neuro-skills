@@ -2,6 +2,10 @@
 
 Skills that help Claude work with the [Pango Neuro](https://neuro.pango-gy.com) connector. A skill is a short set of instructions Claude reads when your request matches it, so you do not have to explain each step yourself.
 
+New to skills? See [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) and [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude). The format is the open [Agent Skills](https://agentskills.io) standard, so other apps can read these files too.
+
+## Skills
+
 | Skill | What it does |
 |---|---|
 | [`get-started`](skills/get-started/SKILL.md) | Helps new users connect a platform, ask better questions and fix common problems |
@@ -87,6 +91,22 @@ Ask in your own words, in any language. Claude picks the skill that fits. These 
 - "Lower the bids on these three ad groups."
 
 **You need:** a connected ad platform and permission to edit it. These changes reach live accounts, so Claude shows the exact change and asks before applying it.
+
+## What is in this repository
+
+| Path | Contents |
+|---|---|
+| [`skills/`](skills) | One folder per skill. Each has a `SKILL.md` with a name, a description that tells Claude when to use it, and the instructions |
+| [`.claude-plugin/`](.claude-plugin) | The plugin and marketplace files that Claude installs from |
+| [`.mcp.json`](.mcp.json) | The address of the Pango Neuro connector |
+
+## Before you rely on the results
+
+AI can make mistakes, even with these skills. Check important figures against the ad platform, and read each change before you approve it. Try your first change on a campaign with a small budget.
+
+## Questions and problems
+
+[Open an issue](https://github.com/pango-gy/neuro-skills/issues) and tell us which app you use, what you asked and what happened. Issues are public, so leave out account IDs, customer names and results.
 
 ## Privacy
 
