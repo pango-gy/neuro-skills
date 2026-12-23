@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="../assets/architecture.jpg" width="880" alt="하나의 MCP 커넥터, 14개 오픈 Agent Skills, 모든 AI 앱 호환">
+  <img src="../assets/hero-marketer.jpg" width="760" alt="Pango Neuro Skills로 일하는 데이터 기반 퍼포먼스 마케터">
 </p>
 
 ---
@@ -31,10 +31,16 @@ AI는 광고 API를 빠르게 호출하지만, 에러 없이 틀리는 실수도
 
 **Pango Neuro Skills**는 실제 퍼포먼스 마케팅 실무 절차와 안전장치를 오픈 [Agent Skills](https://agentskills.io) 표준(`SKILL.md`)으로 패키징했습니다.
 
+## 작동 방식
+
+<p align="center">
+  <img src="../assets/architecture-ko.png" width="880" alt="MCP 커넥터 하나, 14개 스킬, 모든 AI 앱 호환">
+</p>
+
 ## 스킬 유무 차이 (Before / After)
 
 <p align="center">
-  <img src="../assets/benchmark-before-after.jpg" width="880" alt="스킬 없음 vs Pango Neuro Skills 실계정 A/B 비교">
+  <img src="../assets/benchmark-ko.png" width="880" alt="스킬 없음 vs Pango Neuro Skills 실계정 A/B 비교">
 </p>
 
 | 실제 마케팅 요청 | 스킬 없음 | Pango Neuro Skills 적용 |

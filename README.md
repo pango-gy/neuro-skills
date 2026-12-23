@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/architecture.jpg" width="880" alt="One MCP Connector. 14 Open Agent Skills. Any AI App.">
+  <img src="assets/hero-marketer.jpg" width="760" alt="Data-driven performance marketer powered by Pango Neuro Skills">
 </p>
 
 ---
@@ -31,10 +31,16 @@ AI models are fast at calling ad APIs, and just as fast at making silent mistake
 
 **Pango Neuro Skills** package real performance-marketing workflows and safety guardrails into open [Agent Skills](https://agentskills.io) (`SKILL.md`). New to skills? See [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) and [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
 
+## How it works
+
+<p align="center">
+  <img src="assets/architecture-en.png" width="880" alt="One MCP Connector. 14 Skills. Any AI App.">
+</p>
+
 ## Why skills matter (Before / After)
 
 <p align="center">
-  <img src="assets/benchmark-before-after.jpg" width="880" alt="Without Skills vs With Pango Neuro Skills live-account A/B comparison">
+  <img src="assets/benchmark-en.png" width="880" alt="Without Skills vs With Pango Neuro Skills live-account A/B comparison">
 </p>
 
 | Real marketing task | Without skills | With Pango Neuro Skills |

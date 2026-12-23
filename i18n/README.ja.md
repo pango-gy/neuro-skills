@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="../assets/architecture.jpg" width="880" alt="1つのMCPコネクタ、14のオープンAgent Skills、あらゆるAIアプリに対応">
+  <img src="../assets/hero-marketer.jpg" width="760" alt="Pango Neuro Skillsを活用するデータドリブンなパフォーマンスマーケター">
 </p>
 
 ---
@@ -31,10 +31,16 @@ AIは広告APIを素早く呼び出せますが、エラーを出さずに間違
 
 **Pango Neuro Skills**は、広告運用の実務ノウハウと安全ガードレールをオープンな [Agent Skills](https://agentskills.io) 形式（`SKILL.md`）としてまとめたリポジトリです。
 
+## 仕組み
+
+<p align="center">
+  <img src="../assets/architecture-ja.png" width="880" alt="1つのMCP接続、14のスキル、あらゆるAIアプリに対応">
+</p>
+
 ## スキル導入のビフォー・アフター
 
 <p align="center">
-  <img src="../assets/benchmark-before-after.jpg" width="880" alt="スキルなし vs Pango Neuro Skills 実アカウントA/B比較">
+  <img src="../assets/benchmark-ja.png" width="880" alt="スキルなし vs Pango Neuro Skills 実アカウントA/B比較">
 </p>
 
 | 実務タスク | スキルなし | Pango Neuro Skills 導入後 |
