@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Guide someone through using Pango Neuro well, from the first connection to asking better questions and fixing setup problems. Use when the user is new to Pango Neuro, asks what it can do, how to use it or what to ask, wants to connect an ad platform, or says Neuro tools do not appear, sign-in fails or a platform is disconnected. For a failing data query use neuro-tool-calls; for an actual performance analysis use ad-performance-review.
+description: Guide someone through using Pango Neuro well, from the first connection to asking better questions and fixing connector sign-in or disconnected platform issues. Use when the user is new to Pango Neuro, asks what it can do, how to use it or what to ask, wants to connect an ad platform, or says Neuro tools do not appear, sign-in fails or a platform is disconnected. For GA4, GTM, pixel or conversion tracking failures use tracking-and-measurement-audit; for a failing data query use neuro-tool-calls; for performance analysis use ad-performance-review.
 ---
 
 # Get started with Pango Neuro
@@ -56,9 +56,12 @@ Turn a vague request into a better one by rewriting the user's own sentence, not
 | See what competitors advertise | `competitor_ads__search`. It is not on every plan |
 | Make or resize ad images | `generate_image` or `resize_image`. They can use credits, so say so first |
 | Change a budget, bid or status | The safe-campaign-changes skill |
+| Audit creatives, keywords or competitor ads | The creative-and-keyword-audit skill |
+| Plan a media mix or budget simulation | The media-mix-planner skill |
+| Fix GA4, GTM, pixel or conversion tracking issues | The tracking-and-measurement-audit skill |
 | Add another platform | `connect_platform` |
 
-Offer only what the tool list in this conversation contains. Features differ by plan and by app. For plans, prices and limits, send the user to https://neuro.pango-gy.com instead of answering from memory. Do not expose internal skill names or raw tool names to the user; describe what you can do in plain words.
+Offer only what the tool list in this conversation contains. If write/edit tools are not available (for example, read-only role or edit mode turned off), state plainly what read-only analysis you can still do. Features differ by plan and by app. For plans, prices and limits, send the user to https://neuro.pango-gy.com instead of answering from memory. Do not expose internal skill names or raw tool names to the user; describe what you can do in plain words.
 
 ## Changes to live ads
 

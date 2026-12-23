@@ -14,6 +14,8 @@ Changes made here reach live accounts and can spend real money, sometimes as soo
 - Read the current value with the platform's live settings tool. Reporting data can be a day old.
 - Find where the setting lives. A budget may sit on the campaign or on the ad set.
 - Before any budget change, query whether other campaigns use the same budget. Do not skip this because the request looks simple. Google Ads (`campaign_budget.explicitly_shared` and `campaign_budget.reference_count`), Naver Search Ads and Apple Ads all have shared budgets. If the budget is shared, name the other campaigns and ask whether to change it for all of them or give this campaign its own budget.
+- For new campaigns or clones: warn that copying a campaign or ad set resets machine-learning delivery history, check that targeting (age, location, language) fits the product, and never mix pixels or conversion IDs across workspaces. If a user asks to copy from another workspace, summarize the source settings first and confirm the target workspace's own account and conversion IDs.
+- Distinguish what a platform's API supports in general from what the tools loaded in this session actually support. If no write tool for that resource is in your tool list, say so plainly instead of claiming you can create or edit it.
 
 ## 2. Check the numbers
 
@@ -31,7 +33,8 @@ Changes made here reach live accounts and can spend real money, sometimes as soo
 
 Under the table, say what will happen: the effect on daily spend, anything else the change touches, and whether it can be undone. Then ask for approval.
 
-- "Improve my campaigns" is not approval. Approval covers only the rows shown.
+- "Improve my campaigns" is not approval. Approval covers only the rows shown. If the user says not to change anything yet (strategy or planning only), stay read-only and do not call any write tool.
+- Never re-propose or retry a change the user already rejected in this conversation unless they explicitly ask for it again.
 - If the user named the exact item and value and told you to go ahead without asking, that is approval for that change. Make it, then verify and report.
 - Even then, stop and ask when the change is more than double or half, when it is a deletion, when it touches a shared budget, when the name matches several items, when the change also affects something the user did not name, or when it needs a different method from the one requested, such as creating a new budget or linking the campaign to another one.
 - If the user changes a row, show the corrected table again.
@@ -44,7 +47,7 @@ Under the table, say what will happen: the effect on daily spend, anything else 
 - For more than 5 items, apply 1–2 items first, verify them, then continue.
 - Create new campaigns paused unless the user asked for them to go live.
 - If a call times out or its result is unclear, read the current state before trying again. A blind retry can apply the change twice.
-- If some items fail, stop and report which succeeded and which failed, and ask whether to roll back the applied items or fix and continue. Do not work around an error by changing something the user did not approve.
+- If some items fail, stop and report a clear table listing every succeeded and failed item ID, the exact failure reason, and whether it can be retried; then ask whether to roll back the applied items or fix and continue. Do not work around an error by changing something the user did not approve.
 
 ## 5. Verify and report
 

@@ -1,6 +1,6 @@
 ---
 name: ad-report-deck
-description: Build a PowerPoint (.pptx) advertising report from live ad data with the Pango Neuro connector, using the team's own design guide. Use when the user asks for a PPT, PPTX or PowerPoint file, or a report in their company design, based on ad results. For an answer in chat use ad-performance-review; not for a report that must keep updating, which is a lens in Neuro Drive.
+description: Build or revise a PowerPoint (.pptx) advertising report from live ad data with the Pango Neuro connector, using the team's own design guide. Use when the user asks for a PPT, PPTX or PowerPoint file, a style preview slide, a translation or revision of an existing deck, or a report in their company design based on ad results. For an answer in chat use ad-performance-review; for a report that must keep updating use a lens in Neuro Drive; do not use for plain Excel tables or schedules unless the user also wants slides.
 ---
 
 # Ad report deck
@@ -13,6 +13,7 @@ Requires an app that can run code and create files. Before fetching data, check 
 
 - The numbers must stay current after it is made: make a lens with `drive_create` (format `lens`) instead. A PowerPoint file keeps the numbers it was made with. If the `drive_*` tools are not listed, say that a lens needs a plan with Neuro Drive, and never describe a file as one that updates itself.
 - The file is already in Neuro Drive and the user wants to edit that existing file: use the `drive_*` tools instead of generating a new file.
+- The user wants a 1-slide style sample, a targeted revision from client feedback, or a translation of an existing deck: edit or preview only the requested slide(s) instead of regenerating the entire presentation from scratch.
 - The user asked for slides without naming a format, and this app has its own slides feature: use that feature, with the data and outline steps below.
 - Otherwise build the .pptx here (and upload it to Neuro Drive in step 5 if the user wants it there).
 
@@ -54,7 +55,7 @@ Send the outline first when the deck is longer than about five slides. A default
 ## 5. Fonts and checks
 
 1. Call `get_pptx_font_kit` with every font family in the deck.
-2. Run its install step, then render every slide to an image and look at each one. Fix overlaps, cut-off text and uneven alignment, then render again.
+2. Run its install step, then render every slide to an image and look at each one. Fix overlaps, cut-off text, uneven alignment, and chart unit bugs (especially percentages scaled 100x too high, such as 3500% instead of 35%, or missing currency symbols), then render again.
 3. Compare each number on the slides with the saved data.
 4. Run the kit's embed step last, right before handing over the file.
 

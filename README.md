@@ -11,6 +11,9 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 | [`get-started`](skills/get-started/SKILL.md) | Helps new users connect a platform, ask better questions and fix common problems |
 | [`neuro-tool-calls`](skills/neuro-tool-calls/SKILL.md) | Looks up ad data without the usual mistakes in dates, pages and money units, and fixes failed calls |
 | [`ad-performance-review`](skills/ad-performance-review/SKILL.md) | Compares ad results across channels and explains what changed |
+| [`creative-and-keyword-audit`](skills/creative-and-keyword-audit/SKILL.md) | Audits creative fatigue, brand vs non-brand keywords, wasted search terms and competitor ads |
+| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds channel budget allocations and sanity-checked performance forecasts |
+| [`tracking-and-measurement-audit`](skills/tracking-and-measurement-audit/SKILL.md) | Diagnoses GA4, GTM, pixel, UTM and conversion tracking issues and writes a fix spec |
 | [`ad-hypothesis-test`](skills/ad-hypothesis-test/SKILL.md) | Tests your ideas against ad data and plans the next experiment |
 | [`ad-report-deck`](skills/ad-report-deck/SKILL.md) | Turns ad data into a PowerPoint report that follows your design guide |
 | [`safe-campaign-changes`](skills/safe-campaign-changes/SKILL.md) | Checks, confirms, applies and verifies changes to live campaigns |
@@ -69,6 +72,28 @@ Ask in your own words, in any language. Claude picks the skill that fits. These 
 - "Compare Google, Meta and Naver by cost and conversions for the last 30 days."
 
 **You need:** at least one connected ad platform.
+
+### creative-and-keyword-audit
+
+- "Group our Meta creatives from the last 30 days by concept and check which ones are fatiguing."
+- "Separate brand vs non-brand search performance and list zero-conversion wasted search terms."
+- "Check what ads our top three competitors are running right now."
+
+**You need:** at least one connected ad platform. Competitor ad search depends on your plan.
+
+### media-mix-planner
+
+- "Plan a 30-day media mix with a $30,000 budget split across YouTube, Meta and Search."
+- "Compare a reach-focused plan and a lower-budget conversion plan side by side."
+
+**You need:** an account (connected ad platforms let the forecast use your real historical CPM/CPC).
+
+### tracking-and-measurement-audit
+
+- "GA4 mobile conversions dropped to zero this week. Is it a website bug or GTM?"
+- "Our Google Ads conversion column has button clicks mixed in and purchase values show 1. Help us diagnose it."
+
+**You need:** at least one connected analytics, tag manager or ad platform.
 
 ### ad-hypothesis-test
 
