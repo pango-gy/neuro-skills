@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pango-neuro": { "type": "http", "url": "https://neuro.pango-gy.com/mcp" }
+  }
+}

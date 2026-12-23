@@ -1,0 +1,12 @@
+{
+  "name": "pango-neuro",
+  "description": "Skills for the Pango Neuro connector",
+  "owner": { "name": "Pango GY" },
+  "plugins": [
+    {
+      "name": "pango-neuro",
+      "source": "./",
+      "description": "Review ad performance, test ideas against your data, build PowerPoint reports and change campaigns safely with the Pango Neuro connector."
+    }
+  ]
+}

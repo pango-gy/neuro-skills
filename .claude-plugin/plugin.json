@@ -1,0 +1,9 @@
+{
+  "name": "pango-neuro",
+  "version": "0.1.0",
+  "description": "Review ad performance, test ideas against your data, build PowerPoint reports and change campaigns safely with the Pango Neuro connector.",
+  "author": { "name": "Pango GY", "url": "https://neuro.pango-gy.com" },
+  "privacyPolicyUrl": "https://neuro.pango-gy.com/en/privacy",
+  "homepage": "https://neuro.pango-gy.com",
+  "keywords": ["advertising", "marketing", "reporting", "powerpoint", "mcp"]
+}
