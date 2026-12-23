@@ -1,15 +1,15 @@
 ---
 name: neuro-tool-calls
-description: Look up ad data with Pango Neuro tools without mistakes, covering tool search, argument and field names, dates, pages, money units and errors. Use for a direct data question such as a cost, a list or a table for a period, when a Neuro tool call fails or comes back empty, or when a number looks wrong or does not match the ad platform. For a review of results use ad-performance-review.
+description: Look up ad data with Pango Neuro tools without mistakes, covering tool search, argument and field names, dates, pages, money units and errors. Use for a direct data question such as a cost, a list or a table for a period, when a specific data query fails, times out or comes back empty, or when a number looks wrong or does not match the ad platform. For a review of results use ad-performance-review; for sign-in or disconnected platforms use get-started; for editing live ads use safe-campaign-changes.
 ---
 
 # Pango Neuro tool calls
 
-The costly mistakes here raise no error. The call succeeds, and the number covers the wrong dates, half the rows or the wrong unit. So copy names instead of guessing them, and check each result before you use it.
+The costly mistakes here raise no error. The call succeeds, and the number covers the wrong dates, half the rows or the wrong unit. So copy names instead of guessing them, and check each result before you use it. Reply in the user's language.
 
 ## The loop
 
-1. Call `list_workspaces`. Copy the `id` into `workspace_id` on every platform call. Use only the platforms it lists as connected.
+1. Call `list_workspaces`. If several could fit, ask which one; never pick a client's workspace by guessing. Copy the `id` into `workspace_id` on every platform call. Use only the platforms it lists as connected.
 2. Find the tool and open its definition: the description and the list of arguments. Do this before your first call to each tool, even if you have just used a similar tool on another platform. Some apps show you only tool names, and you have to load the definition or read it from a file. If you cannot find the tool, search in English: platform, thing, action ("meta ads insights").
 3. Write down the start and end dates. Then make the call, with names copied from that definition.
 4. Check the result with the table below. Only then calculate or answer.
@@ -28,7 +28,7 @@ Loading a tool does not run it. Once it is loaded, call it; do not load it again
 
 `list_workspaces` may return `date_ranges` with the usual periods already worked out. Copy those dates. Otherwise:
 
-- "Last 30 days" is 30 dates ending yesterday, so the start is 29 days before yesterday. Today is incomplete: leave it out unless the user wants it.
+- "Last 30 days" is 30 dates ending yesterday in the ad account's time zone, so the start is 29 days before yesterday. Today is incomplete: leave it out unless the user wants it.
 - "Last week" is the previous Monday to Sunday, not the last 7 days. "Last month" is the 1st to the last day of the previous month.
 - Platforms define ready-made periods differently. When you compare platforms, send the same two dates to each.
 - Some tools do not include the end date. The description says so.
@@ -41,11 +41,11 @@ Loading a tool does not run it. Once it is loaded, call it; do not load it again
 | All rows | Many tools return one page. The sum of a page looks like a total | If you see a next page, a cursor, "truncated", or exactly as many rows as the limit, fetch the rest with the same arguments. Do not add up a long list yourself: get the total with the same call without the daily split, or run code |
 | Money | Micros read as currency, or the wrong currency | Use `_in_currency` columns as they are. Without them, divide micros by 1,000,000. Google Ads also returns average costs and cost per conversion in micros, though their names do not say so. Take the currency from the account, not from the user's language |
 | Tax | One platform includes tax in cost and another does not | Read the description. Say so when you compare platforms |
-| Rates | 0.023 and 2.3 can both mean 2.3% | Recompute rates from totals. Do not average them |
+| Rates | 0.023 and 2.3 can both mean 2.3%; ROAS 3.5 and 350% mean the same thing | Recompute rates from totals; do not average them. Never report a 3.5 ROAS multiplier as 3.5% |
 | Columns | Rows are often plain lists in the order of `header` | Match values by header, not by the order you asked for |
 | Empty | No rows is not the same as zero | Check the name, dates, filter and platform before you say there was nothing |
 
-For a figure that matters, ask once more in another way, such as the account total for the same dates. If the two differ, find out why before you answer.
+For a figure that matters, check once more in another way, such as the account total for the same dates. Ignore tiny rounding differences; if a material gap remains, note the likely cause (such as deleted campaigns or attribution differences) rather than looping into rate limits.
 
 Let the tool do the work: sort, filter and limit in the call rather than reading hundreds of rows.
 

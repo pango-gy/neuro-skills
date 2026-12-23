@@ -17,7 +17,9 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 
 ## Install
 
-You need a Pango Neuro account. The plugin includes the skills and the connector `https://neuro.pango-gy.com/mcp`. Sign in with your Neuro account when asked.
+You need a Pango Neuro account. The plugin includes the skills and the remote MCP connector `https://neuro.pango-gy.com/mcp` (Streamable HTTP with OAuth sign-in). Sign in with your Neuro account when asked.
+
+**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits.
 
 ### Claude (web and desktop)
 
@@ -102,7 +104,7 @@ Ask in your own words, in any language. Claude picks the skill that fits. These 
 
 ## Before you rely on the results
 
-AI can make mistakes, even with these skills. Check important figures against the ad platform, and read each change before you approve it. Try your first change on a campaign with a small budget.
+AI can make mistakes, even with these skills. Check important figures against the ad platform, and read each change before you approve it. Try your first change on a campaign with a small budget. If you want read-only access only, assign a read-only workspace role in Pango Neuro or require manual tool approval in your AI app.
 
 ## Questions and problems
 

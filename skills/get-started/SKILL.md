@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Guide someone through using Pango Neuro well, from the first connection to asking better questions and fixing common problems. Use when the user is new to Pango Neuro, asks what it can do, how to use it or what to ask, wants to connect an ad platform, or says its tools are missing or failing. For an actual performance analysis use ad-performance-review.
+description: Guide someone through using Pango Neuro well, from the first connection to asking better questions and fixing setup problems. Use when the user is new to Pango Neuro, asks what it can do, how to use it or what to ask, wants to connect an ad platform, or says Neuro tools do not appear, sign-in fails or a platform is disconnected. For a failing data query use neuro-tool-calls; for an actual performance analysis use ad-performance-review.
 ---
 
 # Get started with Pango Neuro
@@ -28,7 +28,7 @@ Offer two or three requests that fit the platforms they have connected, and run 
 - "Which campaigns spent the most last month with the fewest conversions?"
 - "Show my best creatives from the last 30 days with their images."
 
-Show the result with `show_card` and say in text what it means.
+If `show_card` is available in your tool list, show the result with it and also explain in text what it means. Otherwise write the summary and table in plain text.
 
 ## 3. Teach the habits that matter
 
@@ -58,7 +58,7 @@ Turn a vague request into a better one by rewriting the user's own sentence, not
 | Change a budget, bid or status | The safe-campaign-changes skill |
 | Add another platform | `connect_platform` |
 
-Offer only what the tool list in this conversation contains. Features differ by plan and by app. For plans, prices and limits, send the user to https://neuro.pango-gy.com instead of answering from memory.
+Offer only what the tool list in this conversation contains. Features differ by plan and by app. For plans, prices and limits, send the user to https://neuro.pango-gy.com instead of answering from memory. Do not expose internal skill names or raw tool names to the user; describe what you can do in plain words.
 
 ## Changes to live ads
 
