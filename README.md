@@ -16,7 +16,7 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 | [`local-market-targeting`](skills/local-market-targeting/SKILL.md) | Plans hyper-local targeting with Korean commercial-district, demographic, apartment, foot-traffic and weather data (Korea) |
 | [`pitch-and-competitor-brief`](skills/pitch-and-competitor-brief/SKILL.md) | Builds agency pitch briefs from DART/FTC data (Korea), live competitor ads, estimated spend and app rankings |
 | [`voc-creative-angles`](skills/voc-creative-angles/SKILL.md) | Turns YouTube comments, Naver blogs/cafes and store Q&A into compliant, data-backed ad copy and short-form hooks |
-| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds digital, TV, radio and OTT media mixes with sanity-checked forecasts (TV/OTT catalog: Korea) |
+| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds channel budget allocations and sanity-checked performance forecasts |
 | [`tracking-and-measurement-audit`](skills/tracking-and-measurement-audit/SKILL.md) | Diagnoses GA4, GTM, pixel, UTM and conversion tracking issues and writes a fix spec |
 | [`seo-and-geo-research`](skills/seo-and-geo-research/SKILL.md) | Researches SEO and GEO keywords using Google Keyword Planner, Search Console, GA4 AI referrals and Naver trends |
 | [`ad-hypothesis-test`](skills/ad-hypothesis-test/SKILL.md) | Tests your ideas against ad data and plans the next experiment |
@@ -27,7 +27,7 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 
 You need a Pango Neuro account. The plugin includes the skills and the remote MCP connector `https://neuro.pango-gy.com/mcp` (Streamable HTTP with OAuth sign-in). Sign in with your Neuro account when asked.
 
-**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Karrot Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), Google Search Console, GTM, Naver Smart Store, Coupang, and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits. Korean public market, corporate and TV/OTT datasets cover South Korea only.
+**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Karrot Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), Google Search Console, GTM, Naver Smart Store, Coupang, and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits. Korean public market and corporate datasets cover South Korea only.
 
 ### Claude (web and desktop)
 
@@ -117,10 +117,9 @@ Ask in your own words, in any language. Claude picks the skill that fits. These 
 ### media-mix-planner
 
 - "Plan a 30-day media mix with a $30,000 budget split across YouTube, Meta and Search."
-- "Build a 300M KRW TV, OTT and digital cross-media mix using this month's live TV ad products."
 - "Compare a reach-focused plan and a lower-budget conversion plan side by side."
 
-**You need:** an account (connected ad platforms add real historical CPM/CPC; Korean TV/OTT product catalogs work out of the box).
+**You need:** an account (connected ad platforms add real historical CPM/CPC).
 
 ### tracking-and-measurement-audit
 

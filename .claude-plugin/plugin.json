@@ -1,6 +1,6 @@
 {
   "name": "pango-neuro",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "license": "MIT",
   "description": "Analyze ads, creatives, keywords, store ROAS/inventory, SEO/GEO, tracking, local markets, competitor briefs, media mixes, PowerPoint reports and safe live campaign changes with the Pango Neuro connector.",
   "author": { "name": "Pango GY", "url": "https://neuro.pango-gy.com" },
