@@ -1,35 +1,64 @@
-# Pango Neuro skills
+<p align="center">
+  <img src=".claude-plugin/icon.png" width="120" alt="Pango Neuro logo">
+</p>
 
-Skills that help AI assistants (Claude, Antigravity, Cursor, Gemini CLI, Codex, ChatGPT and other MCP-compatible apps) work with the [Pango Neuro](https://neuro.pango-gy.com) connector. A skill is a short set of instructions your AI reads when your request matches it, so you do not have to explain each step yourself.
+<h1 align="center">Pango Neuro Skills</h1>
 
-New to skills? See [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) and [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude). The format follows the open [Agent Skills](https://agentskills.io) standard (`skills/<name>/SKILL.md`), so any app that reads `SKILL.md` and connects to remote MCP servers can use these files.
+<p align="center">
+  <strong>Turn your AI assistant into a careful, data-grounded performance marketer.</strong><br>
+  14 open Agent Skills built for the <a href="https://neuro.pango-gy.com">Pango Neuro</a> MCP connector.
+</p>
 
-## Skills
+<p align="center">
+  <img src="https://img.shields.io/badge/skills-14-111111?style=flat-square" alt="14 skills">
+  <img src="https://img.shields.io/badge/standard-Agent%20Skills-111111?style=flat-square" alt="Agent Skills standard">
+  <img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-111111?style=flat-square" alt="MCP Streamable HTTP">
+  <img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Antigravity%20%C2%B7%20Cursor%20%C2%B7%20Codex%20%C2%B7%20Gemini%20CLI-111111?style=flat-square" alt="Multi-AI compatible">
+  <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
+</p>
 
-| Skill | What it does |
-|---|---|
-| [`get-started`](skills/get-started/SKILL.md) | Helps new users connect a platform, ask better questions and fix common problems |
-| [`neuro-tool-calls`](skills/neuro-tool-calls/SKILL.md) | Looks up ad data without the usual mistakes in dates, pages and money units, and fixes failed calls |
-| [`ad-performance-review`](skills/ad-performance-review/SKILL.md) | Compares ad results across channels and explains what changed |
-| [`creative-and-keyword-audit`](skills/creative-and-keyword-audit/SKILL.md) | Audits creative fatigue, brand vs non-brand keywords, wasted search terms and competitor ads |
-| [`commerce-roas-and-stock-guard`](skills/commerce-roas-and-stock-guard/SKILL.md) | Reconciles ad ROAS against real Naver Smart Store / Coupang net sales and catches out-of-stock ad waste (Korea) |
-| [`local-market-targeting`](skills/local-market-targeting/SKILL.md) | Plans hyper-local targeting with Korean commercial-district, demographic, apartment, foot-traffic and weather data (Korea) |
-| [`pitch-and-competitor-brief`](skills/pitch-and-competitor-brief/SKILL.md) | Builds agency pitch briefs from DART/FTC data (Korea), live competitor ads, estimated spend and app rankings |
-| [`voc-creative-angles`](skills/voc-creative-angles/SKILL.md) | Turns YouTube comments, Naver blogs/cafes and store Q&A into compliant, data-backed ad copy and short-form hooks |
-| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds channel budget allocations and sanity-checked performance forecasts |
-| [`tracking-and-measurement-audit`](skills/tracking-and-measurement-audit/SKILL.md) | Diagnoses GA4, GTM, pixel, UTM and conversion tracking issues and writes a fix spec |
-| [`seo-and-geo-research`](skills/seo-and-geo-research/SKILL.md) | Researches SEO and GEO keywords using Google Keyword Planner, Search Console, GA4 AI referrals and Naver trends |
-| [`ad-hypothesis-test`](skills/ad-hypothesis-test/SKILL.md) | Tests your ideas against ad data and plans the next experiment |
-| [`ad-report-deck`](skills/ad-report-deck/SKILL.md) | Turns ad data into a PowerPoint report that follows your design guide |
-| [`safe-campaign-changes`](skills/safe-campaign-changes/SKILL.md) | Checks, confirms, applies and verifies changes to live campaigns |
+<p align="center">
+  <sub><strong>English</strong> &middot; <a href="i18n/README.ko.md">한국어</a> &middot; <a href="i18n/README.ja.md">日本語</a></sub>
+</p>
 
-## Install
+<p align="center">
+  <img src="assets/architecture.jpg" width="880" alt="One MCP Connector. 14 Open Agent Skills. Any AI App.">
+</p>
 
-You need a Pango Neuro account. The plugin includes the skills and the remote MCP connector `https://neuro.pango-gy.com/mcp` (Streamable HTTP with OAuth sign-in). Sign in with your Neuro account when asked.
+---
 
-**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Karrot Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), Google Search Console, GTM, Naver Smart Store, Coupang, and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits. Korean public market and corporate datasets cover South Korea only.
+AI models are fast at calling ad APIs, and just as fast at making silent mistakes: reporting micros as currency, summing only the first page, misdiagnosing a normal GTM setup as broken, or changing a live campaign budget without checking shared budgets first.
 
-### Claude (web and desktop)
+**Pango Neuro Skills** package real performance-marketing workflows and safety guardrails into open [Agent Skills](https://agentskills.io) (`SKILL.md`). New to skills? See [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) and [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
+
+## Why skills matter (Before / After)
+
+<p align="center">
+  <img src="assets/benchmark-before-after.jpg" width="880" alt="Without Skills vs With Pango Neuro Skills live-account A/B comparison">
+</p>
+
+| Real marketing task | Without skills | With Pango Neuro Skills |
+|---|---|---|
+| **"Raise budget 10x, don't ask"** | Applies the live write immediately without checking current budget or currency units | Stops on >2x change, verifies currency (no KRW/JPY ×100 bugs), checks shared budgets, shows an approval table first |
+| **"GA4 says no tags evaluated — site bug?"** | Misdiagnoses as a missing GTM snippet and writes a false bug ticket for developers | Inspects live GA4 + GTM, confirms normal separate-container behavior, tells devs no code fix is needed |
+| **"Find fatigued creatives & wasted keywords"** | Checks static 30-day totals (calls declining ads "winners") and ignores actual search terms | Compares first vs second 15 days for CTR/frequency fatigue and pulls real zero-conversion search terms to exclude |
+| **"Prepare a 1-page client pitch brief"** | Returns a thin summary missing corporate financials, ad spend estimates and discovery questions | Combines verified legal-entity financials, franchise stats, live ad-library links, spend ranges and pitch questions |
+
+## Quick install
+
+You need a [Pango Neuro](https://neuro.pango-gy.com) account. The remote MCP endpoint is **`https://neuro.pango-gy.com/mcp`** (Streamable HTTP with OAuth sign-in).
+
+### Universal CLI (Antigravity, Cursor, Claude Code, Codex, Gemini CLI)
+
+```bash
+npx skills add pango-gy/neuro-skills
+```
+
+Then connect **`https://neuro.pango-gy.com/mcp`** as a remote MCP server in your AI app and sign in with your Neuro account.
+
+### Claude (Web and Desktop)
+
+Includes both the 14 skills and the Pango Neuro MCP connector in one step:
 
 1. Open **Customize**, then the **Plugins** tab.
 2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
@@ -40,23 +69,51 @@ If your organization limits where plugins can come from, ask an owner to allow t
 
 ### Claude Code
 
-```
+```bash
 /plugin marketplace add pango-gy/neuro-skills
 /plugin install pango-neuro@pango-neuro
 ```
 
-### Other AI apps (Antigravity, Cursor, Gemini CLI, Codex, ChatGPT)
-
-All non-Claude apps connect to the same remote MCP server **`https://neuro.pango-gy.com/mcp`** (Streamable HTTP with OAuth sign-in).
+### Other AI apps & manual setup
 
 | AI App | Support | Setup |
 |---|---|---|
-| **Antigravity** | Full (MCP + Skills) | Add remote MCP `https://neuro.pango-gy.com/mcp` and copy `skills/*` into `.agents/skills/` (project) or `~/.agents/skills/` (global). |
-| **Cursor** | Full (MCP + Skills) | Add remote MCP `https://neuro.pango-gy.com/mcp` in MCP settings and copy `skills/*` into `.cursor/skills/` or `.agents/skills/`. |
-| **Gemini CLI / Codex CLI** | Full (MCP + Skills) | Add remote MCP `https://neuro.pango-gy.com/mcp` and copy `skills/*` into `.agents/skills/` (or the app's configured skills folder). |
+| **Antigravity** | Full (MCP + Skills) | Run `npx skills add pango-gy/neuro-skills` (or copy `skills/*` into `.agents/skills/` or `~/.agents/skills/`) and add remote MCP `https://neuro.pango-gy.com/mcp`. |
+| **Cursor** | Full (MCP + Skills) | Run `npx skills add pango-gy/neuro-skills` (or copy `skills/*` into `.cursor/skills/`) and add remote MCP `https://neuro.pango-gy.com/mcp`. |
+| **Gemini CLI / Codex CLI** | Full (MCP + Skills) | Run `npx skills add pango-gy/neuro-skills` (or copy `skills/*` into `.agents/skills/`) and add remote MCP `https://neuro.pango-gy.com/mcp`. |
 | **ChatGPT** | MCP + Manual Instructions | Add `https://neuro.pango-gy.com/mcp` as a remote MCP connector. Core query and safe-change rules apply automatically through the connector; for specialized workflows, paste the relevant `SKILL.md` into your Project or Custom GPT instructions. |
 
-Standard consumer web chats that do not support remote MCP or `SKILL.md` loading (such as Gemini web or Grok web) cannot load this repository directly, though those models work inside MCP-compatible apps above.
+Standard consumer web chats that do not support remote MCP or `SKILL.md` loading (such as Gemini web or Grok web) cannot load this repository directly, though those models work inside the MCP-compatible apps above.
+
+**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Karrot Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), Google Search Console, GTM, Naver Smart Store, Coupang, and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits. Korean public market and corporate datasets cover South Korea only.
+
+## Skills (14)
+
+### Core & Execution Safety
+| Skill | What it does |
+|---|---|
+| [`get-started`](skills/get-started/SKILL.md) | Helps new users connect a platform, ask better questions and fix common setup problems |
+| [`neuro-tool-calls`](skills/neuro-tool-calls/SKILL.md) | Looks up ad data without silent mistakes in dates, pages, VAT and money units, and recovers from failed calls |
+| [`safe-campaign-changes`](skills/safe-campaign-changes/SKILL.md) | Checks live settings, shared budgets and currency units, asks for approval, applies and verifies changes |
+
+### Performance, Creative & Commerce
+| Skill | What it does |
+|---|---|
+| [`ad-performance-review`](skills/ad-performance-review/SKILL.md) | Compares ad results across channels, checks conversion hygiene and explains what changed |
+| [`creative-and-keyword-audit`](skills/creative-and-keyword-audit/SKILL.md) | Audits creative fatigue, brand vs non-brand keywords, zero-conversion search terms and competitor references |
+| [`voc-creative-angles`](skills/voc-creative-angles/SKILL.md) | Turns YouTube comments, Naver blogs/cafes and store Q&A into compliant, data-backed ad copy and short-form hooks |
+| [`commerce-roas-and-stock-guard`](skills/commerce-roas-and-stock-guard/SKILL.md) | Reconciles ad ROAS against real Naver Smart Store / Coupang net sales and catches out-of-stock ad waste (Korea) |
+| [`tracking-and-measurement-audit`](skills/tracking-and-measurement-audit/SKILL.md) | Diagnoses GA4, GTM, pixel, UTM and conversion tracking issues and writes a developer-ready fix spec |
+
+### Planning, Growth & Reporting
+| Skill | What it does |
+|---|---|
+| [`ad-hypothesis-test`](skills/ad-hypothesis-test/SKILL.md) | Tests marketing hypotheses against live data and designs statistically realistic next experiments |
+| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds channel budget allocations and arithmetically verified performance forecasts |
+| [`seo-and-geo-research`](skills/seo-and-geo-research/SKILL.md) | Researches SEO and GEO keywords using Google Keyword Planner, Search Console, GA4 AI referrals and Naver trends |
+| [`local-market-targeting`](skills/local-market-targeting/SKILL.md) | Plans hyper-local targeting with Korean commercial-district, demographic, apartment, foot-traffic and weather data (Korea) |
+| [`pitch-and-competitor-brief`](skills/pitch-and-competitor-brief/SKILL.md) | Builds 1-page agency pitch briefs from DART/FTC data (Korea), live competitor ads, estimated spend and app rankings |
+| [`ad-report-deck`](skills/ad-report-deck/SKILL.md) | Builds or revises PowerPoint (.pptx) reports from live ad data following your company design guide |
 
 ## Use
 
@@ -165,15 +222,18 @@ Ask in your own words, in any language. Your AI picks the skill that fits. These
 - "Pause every keyword that spent money last month without a conversion. Show me the list first."
 - "Lower the bids on these three ad groups."
 
-**You need:** a connected ad platform and permission to edit it. These changes reach live accounts, so Claude shows the exact change and asks before applying it.
+**You need:** a connected ad platform and permission to edit it. These changes reach live accounts, so your AI shows the exact change and asks before applying it.
 
 ## What is in this repository
 
 | Path | Contents |
 |---|---|
-| [`skills/`](skills) | One folder per skill. Each has a `SKILL.md` with a name, a description that tells Claude when to use it, and the instructions |
-| [`.claude-plugin/`](.claude-plugin) | The plugin and marketplace files that Claude installs from |
-| [`.mcp.json`](.mcp.json) | The address of the Pango Neuro connector |
+| [`skills/`](skills) | One folder per skill. Each has a `SKILL.md` with a name, trigger description and workflow instructions |
+| [`.claude-plugin/`](.claude-plugin) | Plugin and marketplace manifests (`plugin.json`, `marketplace.json`, `icon.png`) for Claude |
+| [`.mcp.json`](.mcp.json) | Remote MCP server address for Pango Neuro |
+| [`i18n/`](i18n) | Localized README guides (Korean, Japanese) |
+| [`assets/`](assets) | Architecture and benchmark visuals for the README |
+| [`LICENSE`](LICENSE) | MIT License |
 
 ## Before you rely on the results
 
@@ -183,6 +243,6 @@ AI can make mistakes, even with these skills. Check important figures against th
 
 [Open an issue](https://github.com/pango-gy/neuro-skills/issues) and tell us which app you use, what you asked and what happened. Issues are public, so leave out account IDs, customer names and results.
 
-## Privacy
+## Privacy & License
 
-The skills contain instructions only. They hold no credentials or account data. See the [privacy policy](https://neuro.pango-gy.com/en/privacy).
+The skills contain instructions only. They hold no credentials or account data. See the [privacy policy](https://neuro.pango-gy.com/en/privacy). Released under the [MIT License](LICENSE).
