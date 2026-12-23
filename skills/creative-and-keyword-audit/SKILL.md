@@ -1,6 +1,6 @@
 ---
 name: creative-and-keyword-audit
-description: Audit ad creatives for fatigue and winning angles, find wasted search terms and negative keyword candidates, and compare competitor ads with the Pango Neuro connector. Use when the user asks which creatives or banners perform best, checks creative fatigue, reviews search terms or brand vs non-brand keywords, looks for zero-conversion wasted spend, or compares competitor ads. For overall account performance use ad-performance-review; for pausing items or adding negative keywords use safe-campaign-changes.
+description: Audit your own account's ad creatives for fatigue and winning angles, find wasted search terms and negative keyword candidates, and scan competitor ads for creative references. Use when checking creative fatigue, reviewing search terms or brand vs non-brand keywords, finding zero-conversion wasted spend, or scanning competitor creatives alongside your own account. For full company/pitch competitor research use pitch-and-competitor-brief; for new ad copy from customer comments/Q&A use voc-creative-angles; for pausing items or adding negative keywords use safe-campaign-changes.
 ---
 
 # Creative and keyword audit

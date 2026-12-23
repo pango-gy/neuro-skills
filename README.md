@@ -12,7 +12,11 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 | [`neuro-tool-calls`](skills/neuro-tool-calls/SKILL.md) | Looks up ad data without the usual mistakes in dates, pages and money units, and fixes failed calls |
 | [`ad-performance-review`](skills/ad-performance-review/SKILL.md) | Compares ad results across channels and explains what changed |
 | [`creative-and-keyword-audit`](skills/creative-and-keyword-audit/SKILL.md) | Audits creative fatigue, brand vs non-brand keywords, wasted search terms and competitor ads |
-| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds channel budget allocations and sanity-checked performance forecasts |
+| [`commerce-roas-and-stock-guard`](skills/commerce-roas-and-stock-guard/SKILL.md) | Reconciles ad ROAS against real Naver Smart Store / Coupang net sales and catches out-of-stock ad waste (Korea) |
+| [`local-market-targeting`](skills/local-market-targeting/SKILL.md) | Plans hyper-local targeting with Korean commercial-district, demographic, apartment, foot-traffic and weather data (Korea) |
+| [`pitch-and-competitor-brief`](skills/pitch-and-competitor-brief/SKILL.md) | Builds agency pitch briefs from DART/FTC data (Korea), live competitor ads, estimated spend and app rankings |
+| [`voc-creative-angles`](skills/voc-creative-angles/SKILL.md) | Turns YouTube comments, Naver blogs/cafes and store Q&A into compliant, data-backed ad copy and short-form hooks |
+| [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds digital, TV, radio and OTT media mixes with sanity-checked forecasts (TV/OTT catalog: Korea) |
 | [`tracking-and-measurement-audit`](skills/tracking-and-measurement-audit/SKILL.md) | Diagnoses GA4, GTM, pixel, UTM and conversion tracking issues and writes a fix spec |
 | [`seo-and-geo-research`](skills/seo-and-geo-research/SKILL.md) | Researches SEO and GEO keywords using Google Keyword Planner, Search Console, GA4 AI referrals and Naver trends |
 | [`ad-hypothesis-test`](skills/ad-hypothesis-test/SKILL.md) | Tests your ideas against ad data and plans the next experiment |
@@ -23,7 +27,7 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 
 You need a Pango Neuro account. The plugin includes the skills and the remote MCP connector `https://neuro.pango-gy.com/mcp` (Streamable HTTP with OAuth sign-in). Sign in with your Neuro account when asked.
 
-**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits.
+**Supported platforms:** Google Ads, Meta Ads, Naver Search Ads, Kakao Moment, TikTok Ads, Karrot Ads, Yahoo! JAPAN Ads (LY Ads), Google Analytics (GA4), Google Search Console, GTM, Naver Smart Store, Coupang, and more. Basic reporting and analysis work with any connected platform; Neuro Drive, competitor ad search and image tools depend on your plan or credits. Korean public market, corporate and TV/OTT datasets cover South Korea only.
 
 ### Claude (web and desktop)
 
@@ -82,12 +86,41 @@ Ask in your own words, in any language. Claude picks the skill that fits. These 
 
 **You need:** at least one connected ad platform. Competitor ad search depends on your plan.
 
+### commerce-roas-and-stock-guard
+
+- "Compare our Meta and Naver ad ROAS against actual Naver Smart Store net sales and returns for the last 30 days."
+- "Check if any active ad campaigns are spending money on Coupang SKUs that are out of stock or nearly sold out."
+
+**You need:** at least one connected ad platform and a connected Naver Smart Store or Coupang account.
+
+### local-market-targeting
+
+- "Compare Seongsu-dong, Gangnam and Yeouido by target age population, apartment households and competitor clinics to plan our local ads."
+- "Check upcoming Korean holidays and weather to time our neighborhood Karrot Ads and Meta local push."
+
+**You need:** an account (public Korean market data works out of the box; connected local ad accounts add live performance).
+
+### pitch-and-competitor-brief
+
+- "Build a 1-page agency pitch brief for Brand X using DART financials, live competitor ads and estimated ad spend."
+- "Compare these three franchise brands by store count, average revenue and active social ad angles."
+
+**You need:** an account (competitor ad search and some research tools depend on your plan).
+
+### voc-creative-angles
+
+- "Mine YouTube comments and Naver cafe posts about our category to write 5 short-form ad hooks paired with our winning Meta video format."
+- "Turn our most frequent Smart Store product Q&A objections into fresh ad headlines."
+
+**You need:** an account (connected ad or commerce accounts let you pair VoC themes with winning ad formats and store Q&A).
+
 ### media-mix-planner
 
 - "Plan a 30-day media mix with a $30,000 budget split across YouTube, Meta and Search."
+- "Build a 300M KRW TV, OTT and digital cross-media mix using this month's live TV ad products."
 - "Compare a reach-focused plan and a lower-budget conversion plan side by side."
 
-**You need:** an account (connected ad platforms let the forecast use your real historical CPM/CPC).
+**You need:** an account (connected ad platforms add real historical CPM/CPC; Korean TV/OTT product catalogs work out of the box).
 
 ### tracking-and-measurement-audit
 

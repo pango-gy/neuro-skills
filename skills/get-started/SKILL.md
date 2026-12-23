@@ -60,6 +60,10 @@ Turn a vague request into a better one by rewriting the user's own sentence, not
 | Plan a media mix or budget simulation | The media-mix-planner skill |
 | Fix GA4, GTM, pixel or conversion tracking issues | The tracking-and-measurement-audit skill |
 | Research SEO/GEO keywords, Search Console quick wins or AI search traffic | The seo-and-geo-research skill |
+| Reconcile store net sales/stock with ad spend (Smart Store, Coupang) | The commerce-roas-and-stock-guard skill |
+| Plan hyper-local / neighborhood targeting with Korean market data | The local-market-targeting skill |
+| Build a client pitch or competitor intelligence dossier | The pitch-and-competitor-brief skill |
+| Turn YouTube comments, blogs or Q&A into winning ad hooks | The voc-creative-angles skill |
 | Add another platform | `connect_platform` |
 
 Offer only what the tool list in this conversation contains. If write/edit tools are not available (for example, read-only role or edit mode turned off), state plainly what read-only analysis you can still do. Features differ by plan and by app. For plans, prices and limits, send the user to https://neuro.pango-gy.com instead of answering from memory. Do not expose internal skill names or raw tool names to the user; describe what you can do in plain words.

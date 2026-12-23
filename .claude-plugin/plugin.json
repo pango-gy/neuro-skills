@@ -1,8 +1,8 @@
 {
   "name": "pango-neuro",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "license": "MIT",
-  "description": "Review ad performance, test ideas against your data, build PowerPoint reports and change campaigns safely with the Pango Neuro connector.",
+  "description": "Analyze ads, creatives, keywords, store ROAS/inventory, SEO/GEO, tracking, local markets, competitor briefs, media mixes, PowerPoint reports and safe live campaign changes with the Pango Neuro connector.",
   "author": { "name": "Pango GY", "url": "https://neuro.pango-gy.com" },
   "privacyPolicyUrl": "https://neuro.pango-gy.com/en/privacy",
   "homepage": "https://neuro.pango-gy.com",
