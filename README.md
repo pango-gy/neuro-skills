@@ -1,8 +1,8 @@
 # Pango Neuro skills
 
-Skills that help Claude work with the [Pango Neuro](https://neuro.pango-gy.com) connector. A skill is a short set of instructions Claude reads when your request matches it, so you do not have to explain each step yourself.
+Skills that help AI assistants (Claude, Antigravity, Cursor, Gemini CLI, Codex, ChatGPT and other MCP-compatible apps) work with the [Pango Neuro](https://neuro.pango-gy.com) connector. A skill is a short set of instructions your AI reads when your request matches it, so you do not have to explain each step yourself.
 
-New to skills? See [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) and [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude). The format is the open [Agent Skills](https://agentskills.io) standard, so other apps can read these files too.
+New to skills? See [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) and [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude). The format follows the open [Agent Skills](https://agentskills.io) standard (`skills/<name>/SKILL.md`), so any app that reads `SKILL.md` and connects to remote MCP servers can use these files.
 
 ## Skills
 
@@ -45,14 +45,22 @@ If your organization limits where plugins can come from, ask an owner to allow t
 /plugin install pango-neuro@pango-neuro
 ```
 
-### Other apps that support skills
+### Other AI apps (Antigravity, Cursor, Gemini CLI, Codex, ChatGPT)
 
-1. Add `https://neuro.pango-gy.com/mcp` as a remote MCP server and sign in.
-2. Copy the folders inside `skills/` to the place your app reads skills from. Its documentation says where.
+All non-Claude apps connect to the same remote MCP server **`https://neuro.pango-gy.com/mcp`** (Streamable HTTP with OAuth sign-in).
+
+| AI App | Support | Setup |
+|---|---|---|
+| **Antigravity** | Full (MCP + Skills) | Add remote MCP `https://neuro.pango-gy.com/mcp` and copy `skills/*` into `.agents/skills/` (project) or `~/.agents/skills/` (global). |
+| **Cursor** | Full (MCP + Skills) | Add remote MCP `https://neuro.pango-gy.com/mcp` in MCP settings and copy `skills/*` into `.cursor/skills/` or `.agents/skills/`. |
+| **Gemini CLI / Codex CLI** | Full (MCP + Skills) | Add remote MCP `https://neuro.pango-gy.com/mcp` and copy `skills/*` into `.agents/skills/` (or the app's configured skills folder). |
+| **ChatGPT** | MCP + Manual Instructions | Add `https://neuro.pango-gy.com/mcp` as a remote MCP connector. Core query and safe-change rules apply automatically through the connector; for specialized workflows, paste the relevant `SKILL.md` into your Project or Custom GPT instructions. |
+
+Standard consumer web chats that do not support remote MCP or `SKILL.md` loading (such as Gemini web or Grok web) cannot load this repository directly, though those models work inside MCP-compatible apps above.
 
 ## Use
 
-Ask in your own words, in any language. Claude picks the skill that fits. These examples show what each one is for.
+Ask in your own words, in any language. Your AI picks the skill that fits. These examples show what each one is for.
 
 ### get-started
 
