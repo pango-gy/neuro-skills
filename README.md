@@ -14,6 +14,7 @@ New to skills? See [What are skills?](https://support.claude.com/en/articles/125
 | [`creative-and-keyword-audit`](skills/creative-and-keyword-audit/SKILL.md) | Audits creative fatigue, brand vs non-brand keywords, wasted search terms and competitor ads |
 | [`media-mix-planner`](skills/media-mix-planner/SKILL.md) | Builds channel budget allocations and sanity-checked performance forecasts |
 | [`tracking-and-measurement-audit`](skills/tracking-and-measurement-audit/SKILL.md) | Diagnoses GA4, GTM, pixel, UTM and conversion tracking issues and writes a fix spec |
+| [`seo-and-geo-research`](skills/seo-and-geo-research/SKILL.md) | Researches SEO and GEO keywords using Google Keyword Planner, Search Console, GA4 AI referrals and Naver trends |
 | [`ad-hypothesis-test`](skills/ad-hypothesis-test/SKILL.md) | Tests your ideas against ad data and plans the next experiment |
 | [`ad-report-deck`](skills/ad-report-deck/SKILL.md) | Turns ad data into a PowerPoint report that follows your design guide |
 | [`safe-campaign-changes`](skills/safe-campaign-changes/SKILL.md) | Checks, confirms, applies and verifies changes to live campaigns |
@@ -94,6 +95,13 @@ Ask in your own words, in any language. Claude picks the skill that fits. These 
 - "Our Google Ads conversion column has button clicks mixed in and purchase values show 1. Help us diagnose it."
 
 **You need:** at least one connected analytics, tag manager or ad platform.
+
+### seo-and-geo-research
+
+- "Use Google Keyword Planner and Search Console to find our best SEO quick wins for next month."
+- "Check how much AI search traffic (ChatGPT, Perplexity, Gemini) we get in GA4 and suggest 3 GEO comparison topics."
+
+**You need:** at least one connected Google Ads, Search Console or GA4 account (Naver search trend tools work out of the box for Korean topics).
 
 ### ad-hypothesis-test
 
