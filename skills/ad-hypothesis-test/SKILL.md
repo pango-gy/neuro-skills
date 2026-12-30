@@ -28,7 +28,7 @@ Use identical fields, filters and day counts on both sides, excluding conversion
 | **Is a gap in rates real?** | Chance often makes a gap up to 2 × √(p1(1−p1)/n1 + p2(1−p2)/n2) (trials = clicks for CVR, impressions for CTR) |
 | **Is a gap in counts real?** | At similar clicks, compare |a − b| with 2 × √(a + b) (20 vs 0 is clear; 20 vs 14 is not) |
 | **CPA or ROAS gap?** | Compare CVR and CPC separately; ROAS is noisier because order sizes vary |
-| **Spend with 0 conversions** | At ≥ 3× target CPA spent with 0 conversions, there is only ~5% chance the campaign meets target |
+| **Spend with 0 conversions** | A campaign that truly meets target shows 0 conversions only ~5% of the time at 3× target CPA spent (~14% at 2×). Count this only when tracking works, lag days are excluded and learning has ended |
 | **Creative / channel / A/B test** | Check whether traffic was truly split at random on the same dates with a fixed end. Two ads in one ad set are not a split test |
 
 Use 3 instead of 2 if you scanned many campaigns or peeked early. A real gap must also beat normal week-to-week swings.
@@ -42,7 +42,7 @@ Use 3 instead of 2 if you scanned many campaigns or peeked early. A real gap mus
 ## 4. Next step and experiment design
 
 - **Unknown break:** diagnose cause first (day it broke, tracking, landing page, stock). Say "recorded conversions fell", not "sales were lost", until tracking is cleared.
-- **0 conversions past 3× target CPA:** recommend a cut or fix directly; no test needed.
+- **0 conversions past 3× target CPA** (tracking confirmed, lag days excluded, learning ended): recommend a cut or fix directly; no test needed. If tracking is not confirmed, check that first.
 - **Otherwise, check whether a test can answer** by comparing expected effect size against minimum detectable gap per side:
 
 | Conversions per side (n) | Min true gap to plan for (400 ÷ √n) | Below this may be chance (280 ÷ √n) |
